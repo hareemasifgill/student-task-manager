@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            <span>StudySpace</span>
+        </div>
+
+        <span class="header-label">STUDENT PRODUCTIVITY</span>
+    </header>
+
+    <main class="main-container">
+
+        <section class="welcome-section">
+            <span class="eyebrow">YOUR PERSONAL WORKSPACE</span>
+            <h1>Stay organised. <span>Stay focused.</span></h1>
+            <p>Keep track of your university tasks and make every day productive.</p>
+        </section>
+
+        <section class="task-container">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your Overview</h2>
+                    <p>A little progress every day adds up.</p>
+                </div>
+                <span class="today-label">MY DASHBOARD</span>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <span class="stat-label">TOTAL TASKS</span>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+
+                <div class="stat-card completed-stat">
+                    <span class="stat-label">COMPLETED</span>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+
+                <div class="stat-card pending-stat">
+                    <span class="stat-label">PENDING</span>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+
+            </div>
+
+            <div class="progress-section">
+
+                <div class="progress-heading">
+                    <div>
+                        <h3>Your Progress</h3>
+                        <p>Keep going, you're doing great!</p>
+                    </div>
+
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar"></div>
+                </div>
+
+            </div>
+
+            <div class="task-heading">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>What do you need to get done?</p>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Write a task..."
+                    maxlength="120"
+                >
+
+                <button id="addTaskBtn">+ Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks yet. Add your first task to get started!
+            </p>
+
+        </section>
+
+        <footer>
+            <p>Made with care · StudySpace</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
